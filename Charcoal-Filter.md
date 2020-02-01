@@ -1,1 +1,1 @@
-Used with a Canteen or water bottle to turn its water into purified water.
+Used with a Canteen or water bottle to purify it.
