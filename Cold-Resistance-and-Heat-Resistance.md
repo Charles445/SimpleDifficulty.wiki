@@ -1,5 +1,1 @@
-Craftable as potions, these effects protect you from temperature damage.
-
-Cold Resistance prevents Hypothermia damage.
-
-Heat Resistance prevents Hyperthermia damage.
+Craftable as potions, these effects protect you from [Hypothermia and Hyperthermia](https://github.com/Charles445/SimpleDifficulty/wiki/Hyperthermia-and-Hypothermia) respectively.
