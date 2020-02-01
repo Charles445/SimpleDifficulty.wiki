@@ -1,0 +1,1 @@
+Drinking unclean water can make you thirsty, which will turn your thirst bar green and deplete it quicker than usual.
