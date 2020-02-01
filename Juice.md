@@ -1,0 +1,1 @@
+Juice is very refreshing and more powerful than [Purified Water](https://github.com/Charles445/SimpleDifficulty/wiki/Purified-Water) alone.
