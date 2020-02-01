@@ -1,1 +1,1 @@
-Used with a Canteen or water bottle to purify it.
+Used with a [Canteen](https://github.com/Charles445/SimpleDifficulty/wiki/Canteen) or water bottle to purify it.
