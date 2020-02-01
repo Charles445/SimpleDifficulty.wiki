@@ -1,0 +1,1 @@
+These enchantments apply on your armor and make your armor colder or hotter respectively.
