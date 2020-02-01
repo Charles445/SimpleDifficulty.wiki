@@ -24,7 +24,12 @@
 
 **Effects**
 
+[Cold / Heat Resistance](https://github.com/Charles445/SimpleDifficulty/wiki/Cold-Resistance-and-Heat-Resistance)  
+[Hyperthermia / Hypothermia](https://github.com/Charles445/SimpleDifficulty/wiki/Hyperthermia-and-Hypothermia)  
+
 **Enchantments**
+
+[Chilling / Heating](https://github.com/Charles445/SimpleDifficulty/wiki/Chilling-and-Heating)  
 
 **Config**
 
