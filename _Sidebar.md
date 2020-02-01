@@ -3,14 +3,21 @@
 **Mechanics**
 
 [Thirst](https://github.com/Charles445/SimpleDifficulty/wiki/Thirst)  
-[Temperature](https://github.com/Charles445/SimpleDifficulty/wiki/Temperature)
+[Temperature](https://github.com/Charles445/SimpleDifficulty/wiki/Temperature)  
 
-Blocks
+**Blocks**
 
-Items
+[Campfire](https://github.com/Charles445/SimpleDifficulty/wiki/Campfire)  
+[Chiller / Heater](https://github.com/Charles445/SimpleDifficulty/wiki/Chiller-and-Heater)  
+[Rain Collector](https://github.com/Charles445/SimpleDifficulty/wiki/Rain-Collector)  
 
-Effects
 
-Config
+**Items**
 
-API
+**Effects**
+
+**Enchantments**
+
+**Config**
+
+**API**
