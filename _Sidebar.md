@@ -2,7 +2,8 @@
 
 **Mechanics**
 
-[Thirst](https://github.com/Charles445/SimpleDifficulty/wiki/Thirst)</br>
+[Thirst](https://github.com/Charles445/SimpleDifficulty/wiki/Thirst)  
+[Temperature](https://github.com/Charles445/SimpleDifficulty/wiki/Temperature)
 
 Blocks
 
