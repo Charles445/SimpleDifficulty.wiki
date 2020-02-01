@@ -2,4 +2,14 @@
 
 **Mechanics**
 
-[Thirst](https://github.com/Charles445/SimpleDifficulty/wiki/Thirst)
+[Thirst](https://github.com/Charles445/SimpleDifficulty/wiki/Thirst)</br>
+
+Blocks
+
+Items
+
+Effects
+
+Config
+
+API
