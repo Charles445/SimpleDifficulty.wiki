@@ -7,7 +7,7 @@ You can also drink from a Canteen and water bottles.
 
 Drinking regular water may give you the Thirsty effect, so making Purified Water or Juice is a good idea.
 
-Thirst, like Hunger, has saturation, so more valuable drinks will last longer.
+Thirst, like Hunger, has saturation, so more valuable drinks will last longer. This is shown as gold around the thirst bar.
 
 
 
